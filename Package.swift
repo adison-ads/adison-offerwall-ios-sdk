@@ -1,11 +1,11 @@
-// swift-tools-version:5.7
+// swift-tools-version:6.4
 
 import PackageDescription
 
 let repoURL = "https://github.com/adison-ads/adison-offerwall-ios-sdk/releases/download"
-let artifactVersion = "4.8.8"
+let artifactVersion = "4.8.10"
 let artifactName = "AdisonOfferwallSDK.zip"
-let checksum = "afe572aac78654770cf7f2a7b3968d27a8bf075c4e112521d94e170301f1f221"
+let checksum = "eba02dcf0654d8ea6bb89f514c65fd4d4934b100ca890e2b6205a7b3461ac2df"
 
 // MARK: - Do not change.
 let package = Package(
