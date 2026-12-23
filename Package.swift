@@ -5,9 +5,9 @@
 import PackageDescription
 
 let repoURL = "https://github.com/adison-ads/adison-offerwall-ios-sdk/releases/download"
-let artifactVersion = "5.5.2"
+let artifactVersion = "5.5.4"
 let artifactName = "AdisonOfferwallSDK.zip"
-let checksum = "7761e0d97ef1a1d383c6fef742d7a6fb6311be95d46dca17efc73f1d89051ea5"
+let checksum = "e9a3d119b4a84401e2952191c4acb87c256b1814063aa852c031f58d73d5ade0"
 
 // MARK: - Do not change.
 let package = Package(
